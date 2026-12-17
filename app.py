@@ -36,4 +36,4 @@ def convert_to_ela_image(image, quality=90):
     
     return original, ela_image, mean_diff, high_diff_ratio
 
-uploaded_
+uploaded_file = st.file_uploader("Upload an image (JPG, JPEG, PNG)", type=["jpg", "jpeg", "png"])
